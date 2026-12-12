@@ -26,7 +26,7 @@ a{color:inherit}
 .wrap{width:100%;padding:0 clamp(20px,5vw,80px)}
 h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
 h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
-.lead{color:var(--muted);max-width:60ch}
+.lead{color:var(--muted);max-width:80ch}
 section{padding:88px 0}
 
 /* Header */
@@ -132,6 +132,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14px;display:flex;justify-con
 .svc div:nth-child(2){--c:linear-gradient(135deg,#0E7C86,#3AA7E8)}
 .svc div:nth-child(3){--c:linear-gradient(135deg,#6C5CE7,#3AA7E8)}
 .svc div:nth-child(4){--c:linear-gradient(135deg,#2DBF8B,#0E7C86)}
+.svc div:nth-child(5){--c:linear-gradient(135deg,#CC7364,#72CC64)}
 .card{--c:var(--accent);transition:transform var(--dur) var(--ease-out)}
 .card[data-k="Scan & label"]{--c:#E04E32}
 .card[data-k="Monitoring"]{--c:#0E7C86}
@@ -164,8 +165,8 @@ footer{padding:40px 0;color:var(--muted);font-size:14px;display:flex;justify-con
 <main class="wrap">
   <div class="hero">
     <div>
-      <h1>Aplikasi yang mengikuti <span class="hl">cara kerja</span> Anda.</h1>
-      <p class="lead">Kami membuat aplikasi custom untuk pabrik dan bisnis: scan barcode, cetak label, monitoring produksi, sampai pengelolaan data. Berjalan di jaringan kantor Anda sendiri.</p>
+      <h1>Bangun aplikasi yang mengikuti <span class="hl">cara kerja</span> Anda.</h1>
+      <p class="lead">Kami membuat aplikasi custom untuk lingkungan industri, bisnis, sekolah, & penggunaan pribadi : scan barcode, cetak label, monitoring produksi, sampai pengelolaan data. Berjalan di jaringan kantor Anda sendiri.</p>
       <div class="cta"><a class="btn" data-wa href="#">Ceritakan kebutuhan Anda</a><a class="btn ghost" href="#portofolio">Lihat portofolio</a></div>
     </div>
     <div class="label" aria-hidden="true">
@@ -185,11 +186,13 @@ footer{padding:40px 0;color:var(--muted);font-size:14px;display:flex;justify-con
       <div><h3>Monitoring produksi</h3><p>Layar dashboard real-time untuk hasil inspeksi, output, dan NG.</p></div>
       <div><h3>Pengelolaan data</h3><p>Master data, stok sparepart, dokumen, dan laporan siap ekspor Excel.</p></div>
       <div><h3>Otomasi proses</h3><p>Kirim log, backup data mesin, dan tugas berulang tanpa campur tangan.</p></div>
+      <div><h3>Otomasi Data</h3><p>Record Data Pembelian dan Penjualan (Kasir).</p></div>
     </div>
   </section>
 
   <section id="portofolio">
     <h2>Portofolio</h2>
+    <p class="lead">Dibawah ini adalah app & web yang sudah kami bangun dan digunakan oleh perusahaan indutri</p>
     <p class="lead">Klik salah satu proyek untuk melihat tangkapan layar dan fiturnya.</p>
     <div class="grid" id="grid"></div>
   </section>
@@ -239,8 +242,8 @@ footer{padding:40px 0;color:var(--muted);font-size:14px;display:flex;justify-con
 <script>
 /* ===== PENGATURAN — ubah bagian ini saja ===== */
 const CONFIG = {
-  whatsapp: "6281234567890",              // nomor WA format 62...
-  email: "mitradigital@email.com",
+  whatsapp: "6281225080322",              // nomor WA format 62...
+  email: "mitradigital93@gmail.com",
   logo: "img/logo.png",                   // taruh file logo di folder img/
 };
 /* Gambar disimpan di folder img/. Satu proyek boleh beberapa gambar. */
@@ -260,9 +263,15 @@ const PROYEK = [
   {judul:"Monitoring Backup Data Mesin", kategori:"Otomasi", gambar:["img/backup-1.png"],
    ringkas:"Pantau status backup data dari beberapa line sekaligus.",
    fitur:["Kartu status per line","Deteksi folder yang belum terbackup","Tampilan layar besar"]},
-  {judul:"Aplikasi Kantin & Antrian Makan", kategori:"Pengelolaan data", gambar:["img/kantin-1.png"],
+  {judul:"Kantin & Antrian Makan", kategori:"Pengelolaan data", gambar:["img/kantin-1.png"],
    ringkas:"Scan kartu karyawan untuk antrian dan rekap makan.",
-   fitur:["Scan ID karyawan","Rekap per PIC","Laporan bulanan"]}
+   fitur:["Scan ID karyawan","Rekap per PIC","Laporan bulanan"]},
+  {judul:"Component Traceability", kategori:"Quality Control", gambar:["img/qc-1.png"],
+   ringkas:"Pengelolaan riwayat penggunaan komponen pada proses assembly.",
+   fitur:["Manage Per Part Number","Rekap per PIC","Cetak Laporan daily & monthly"]},
+  {judul:"Scan label input PCB", kategori:"Quality Process", gambar:["img/qp-1.png"],
+   ringkas:"Filter part number PCB sebelum masuk ke proses assembly untuk menghindari part number tercampur.",
+   fitur:["Manage Per Part Number","Rekap per line","Cetak Laporan daily & monthly"]}
 ];
 /* ============================================= */
 
